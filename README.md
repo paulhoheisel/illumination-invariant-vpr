@@ -4,6 +4,8 @@ This project explores a core computer vision problem which is for example releva
 
 I built and evaluated a research pipeline for learning illumination-invariant embeddings that remain stable when scene appearance changes dramatically. The work is designed around the real-world challenge of navigating using camera data only, where lighting variation can make traditional image descriptors fail.
 
+To read about my work in detail, please read my research report "Tohoku_University_Research_Report.pdf".
+
 ## Research problem
 
 Visual place recognition is often the first step in localization and loop closure for autonomous systems. In practice, the same place can look very different across time of day, weather, and seasonal conditions. A model that relies too heavily on raw brightness and texture cues may incorrectly match different areas or fail to recognize the correct one altogether.
